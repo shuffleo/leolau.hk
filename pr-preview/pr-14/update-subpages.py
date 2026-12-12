@@ -49,6 +49,8 @@ WRITINGS_SUMMARY_OVERRIDES = {
         "An intimate meditation on co-creating with AI, where control, identity, and meaning are constantly renegotiated.",
     "the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48":
         "A skeptical look at wetware computing, from neurons on a chip to living tissue as techno-capitalist infrastructure.",
+    "when-ai-sets-the-research-agenda-for-evaluation-931809a2c9690332c65c0369871c8b04":
+        "Five human-centred ideas for keeping AI evaluation grounded in people, rather than in what is easy to measure.",
 }
 
 SITE_URL = "https://leolau.hk"

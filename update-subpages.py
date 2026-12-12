@@ -33,7 +33,7 @@ import re
 
 import markdown
 
-ASSET_VERSION = "20260616-1"
+ASSET_VERSION = "20261212-1"
 
 ENTRY_DIR_RE = re.compile(
     r"^(?P<slug>.+)-(?P<id>[0-9a-f]{32})$"
@@ -47,6 +47,8 @@ WRITINGS_SUMMARY_OVERRIDES = {
         "A deep look at what human touch means in AI art across effort, intent, authenticity, and lived experience.",
     "we-are-not-the-artists-we-are-the-medium-3b7d731da01a01470fc2f3cffbc6f46e":
         "An intimate meditation on co-creating with AI, where control, identity, and meaning are constantly renegotiated.",
+    "the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48":
+        "A skeptical look at wetware computing, from neurons on a chip to living tissue as techno-capitalist infrastructure.",
 }
 
 SITE_URL = "https://leolau.hk"

@@ -125,24 +125,29 @@ function processYouTubeEmbeds(html) {
     return temp.innerHTML;
 }
 
-// Improve image handling
+function rewriteRelativeAssetSrc(el) {
+    const assetBase = typeof window !== 'undefined' ? window.__LEO_ENTRY_ASSET_BASE : null;
+    if (!assetBase) return;
+    const src = el.getAttribute('src');
+    if (src && !/^(https?:|data:|blob:)/i.test(src)) {
+        try {
+            el.setAttribute('src', new URL(src, assetBase).href);
+        } catch (e) { /* keep original */ }
+    }
+}
+
+// Improve image handling. Also rewrite relative <video>/<source src> so local
+// recordings still load after updateUrlSlug() changes the address-bar path.
 function improveImageHandling(html) {
     const temp = document.createElement('div');
     temp.innerHTML = html;
     
     const images = temp.querySelectorAll('img');
-    const assetBase = typeof window !== 'undefined' ? window.__LEO_ENTRY_ASSET_BASE : null;
     images.forEach(img => {
         img.setAttribute('loading', 'lazy');
-        if (assetBase) {
-            const src = img.getAttribute('src');
-            if (src && !/^https?:\/\//i.test(src)) {
-                try {
-                    img.setAttribute('src', new URL(src, assetBase).href);
-                } catch (e) { /* keep original */ }
-            }
-        }
+        rewriteRelativeAssetSrc(img);
     });
+    temp.querySelectorAll('video, source').forEach(rewriteRelativeAssetSrc);
     
     return temp.innerHTML;
 }

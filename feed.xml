@@ -5,8 +5,69 @@
     <link>https://leolau.hk/</link>
     <description>Art, writings, and projects by Leo Lau</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:08:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:31:42 +0000</lastBuildDate>
     <atom:link href="https://leolau.hk/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The boundary between self and stuff</title>
+      <link>https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/</link>
+      <guid isPermaLink="true">https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/</guid>
+      <description>A skeptical look at wetware computing, from neurons on a chip to living tissue as techno-capitalist infrastructure.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<h1>The boundary between self and stuff</h1>
+<p>Published: 2026-12-12<br>
+Author: Leo Lau  </p>
+<hr>
+<p>Yesterday, I watched a live demo of 200,000 living human neurons on a silicon chip playing Pong.</p>
+<p><img alt="Slide titled Who is Cortical Labs, including the sci-fi question of harnessing neurons outside a body" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/who-is-cortical-labs.webp"></p>
+<blockquote>
+<p><em>Slide from the CUHK lecture &ldquo;Agents, Individualism and Modernisation&rdquo;, 11 December 2026.</em></p>
+</blockquote>
+<p>Cortical labs has this idea to reprogram blood cells into neurons, grow them on an electrode array, stimulate them with electrical signals, and read their spikes.</p>
+<p><img alt="Slide on the biological substrate, from donor cells and iPSCs to neural networks on a multielectrode array" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/biological-substrate.webp"></p>
+<blockquote>
+<p><em>Biological substrate slide.</em></p>
+</blockquote>
+<p>Like any form of classical conditioning, training requires a clear goal and a mechanism for reward and punishment. Their CL1 bio-computer rewards the neurons with structured, predictable sine waves (almost like music) and punishes them with chaotic white noise. Driven by this feedback, the culture eventually learns to play Pong, Doom, or even pilot a robotic dog.</p>
+<p><img alt="Slide of the CL1, described as the world's first commercial code-deployable biological computer" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/cl1.webp"></p>
+<blockquote>
+<p><em>CL1 slide.</em></p>
+</blockquote>
+<video controls playsinline preload="metadata" width="1080" height="1920" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/demo-dashboard.mp4"></video>
+
+<blockquote>
+<p><em>Demo dashboard.</em></p>
+</blockquote>
+<video controls playsinline preload="metadata" width="1080" height="1920" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/per-channel-neuron-signals.mp4"></video>
+
+<blockquote>
+<p><em>Per-channel neuron signals.</em></p>
+</blockquote>
+<video controls playsinline preload="metadata" width="1080" height="1920" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/channel-37-stimulation.mp4"></video>
+
+<blockquote>
+<p><em>3D view and stimulation of channel 37.</em></p>
+</blockquote>
+<p>The underlying mechanism relies on the free energy principle: living systems inherently seek predictability and lower entropy, settling into a dynamic sweet spot between rigid order and total chaos.</p>
+<p>While translating this biological imperative into wetware is fascinating, I remain skeptical of its second-order effects and the why behind the venture. Will energy-efficient biological computation actually solve the power crisis of modern data centers? History suggests the opposite (a classic Jevons paradox). When compute becomes cheaper and venture capital floods in, expectations expand, and total demand inevitably rises to consume the surplus.</p>
+<p>Looking at the investors backing the lab, the motivation looks less like sustainability and more like control, the pursuit of the AGI myth, and a race to stake claims in a regulatory Wild West where early rent-seeking is still possible.</p>
+<p><img alt="Slide on E.E.G. Kiss, a participatory performance by Karen Lancel and Hermen Maat" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/eeg-kiss.webp"></p>
+<blockquote>
+<p><em>Art slide: E.E.G. Kiss.</em></p>
+</blockquote>
+<p><img alt="Slide titled Life is governed through institutions, mapping university, prison, hospital, factory, and court to knowledge, health, conduct, productivity, and social order" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/life-governed-through-institutions.webp"></p>
+<blockquote>
+<p><em>Theory slide: life governed through institutions.</em></p>
+</blockquote>
+<p><img alt="Slide contrasting disciplinary power at the individual scale with biopolitics at the population scale" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/disciplinary-power-and-biopolitics.webp"></p>
+<blockquote>
+<p><em>Theory slide: disciplinary power and biopolitics.</em></p>
+</blockquote>
+<p><img alt="Slide contrasting institutional modernity with computational modernity" src="https://leolau.hk/writings/the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/institutional-and-computational-modernity.webp"></p>
+<blockquote>
+<p><em>Theory slide: institutional modernity and computational modernity.</em></p>
+</blockquote>
+<p>History follows a familiar pattern. Chattel slavery expanded unchecked before universal human rights were codified; predatory data extraction thrived long before the GDPR and modern privacy laws. In the same way, the use of living tissue as techno-capitalist infrastructure will proliferate before legal frameworks catch up. Before society has even finished adapting to synthetic AI, the boundary between self and stuff (between inalienable agency and exploitable resource) is about to be tested all over again.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Offload</title>
       <link>https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/</link>

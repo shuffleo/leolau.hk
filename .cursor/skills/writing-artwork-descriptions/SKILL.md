@@ -37,6 +37,8 @@ Fields: Title, Year, then the medium line (materials, then dimensions or duratio
 
 On this site's Work pages these are `# Title`, `Year:`, and `Type:`. `Type:` holds the medium line plus dimensions or duration. Keep the key name and change only the content. Mirror the same string in the `works/content.md` table row.
 
+**Page order:** after `---`, images and embeds come first, then the description. Stills, then video or audio, then the paragraphs. Do not place media after the explanation.
+
 **Medium line rules:**
 
 1. **Noun phrases only.** Materials and, where defining, technique. No verbs, no sentences, no commentary, no trailing full stop.

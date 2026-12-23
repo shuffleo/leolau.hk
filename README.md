@@ -62,7 +62,9 @@ Type: medium, duration/dimensions
 
 ---
 
-[description paragraphs, embeds, images]
+[images and embeds]
+
+[description paragraphs]
 ```
 
 - `Year:` and `Type:` metadata follow the same trailing-space convention.

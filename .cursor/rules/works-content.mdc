@@ -21,9 +21,9 @@ Type: medium, duration/dimensions
 
 ---
 
-[description paragraphs — see the "writing-artwork-descriptions" skill]
+[images and embeds first]
 
-[embeds, images, or links as needed]
+[description paragraphs — see the "writing-artwork-descriptions" skill]
 ```
 
 - **Title** is the `# heading` — the source of truth for the URL slug and listings.
@@ -32,6 +32,7 @@ Type: medium, duration/dimensions
 - The `---` rule separates metadata from body content.
 - Bare YouTube URLs become embedded players; `[text](url)` stays a plain link.
 - **Image paths must use `./` prefix:** `![alt](./filename.webp)`, not `![alt](filename.webp)`.
+- **Images and embeds come before the explanation.** After `---`, put stills, then video or audio embeds, then the description paragraphs. Do not move media back below the text.
 
 ## Listing table
 

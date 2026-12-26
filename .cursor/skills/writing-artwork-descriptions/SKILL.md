@@ -114,12 +114,12 @@ Do not open with an abstract theme ("This work explores…"), a tool credit, or 
 
 ### Material Mechanics Rule
 
-In the body, name the materials the viewer encounters and describe a making decision that shaped the result. For digital or time-based work, the material might be footage, recorded sound, or source images. Say what the artist did and what changed in the work; don't turn the description into a tool list or a production log. Use only details supported by the notes.
+In the body, name the materials that matter to the work and connect what they do to the idea they carry. Do the same for a process or tool when how the work was made helps explain what it means.
 
 - ❌ *"cast resin and copper"*
 - ✅ *"translucent cast resin that traps suspended copper dust, holding decay mid-air"*
 
-Keep the materials and process details that change how the reader understands this piece. The medium line still follows the label conventions above.
+The medium line is still a factual list. In the body, leave incidental materials in that list rather than forcing a conceptual reading onto each one.
 
 ### Vocabulary & Verb Matrix
 
@@ -225,6 +225,8 @@ Be ready to revise into:
 
 ## Red Flags — Fix If the Draft…
 
+Use these as revision prompts. How much material, process, or practice context belongs in the body depends on the work and the length of the text.
+
 - Opens with an abstract theme or with mechanism instead of the physical work
 - Breaks the Sentence 1 formula
 - Sounds like a curator wrote it
@@ -235,7 +237,7 @@ Be ready to revise into:
 - Lacks image, experience, or tension
 - Performs authenticity — sounds deep but says nothing specific
 - Reduces the medium to a tool credit
-- Leaves out what the work is made from or a specific choice that shaped it
+- Lists a defining material without showing what it does for the idea, or skips a making choice that would clarify the work
 - Has no sense of scale, surface, light, or space
 - Repeats the artist's biography instead of explaining this piece; keep practice context only when it clarifies a choice or stake in the work
 - Tells viewers what to feel instead of describing what they encounter

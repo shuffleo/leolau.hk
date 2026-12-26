@@ -114,12 +114,12 @@ Do not open with an abstract theme ("This work explores…"), a tool credit, or 
 
 ### Material Mechanics Rule
 
-Never list a material or tool in isolation. Tie its physical property to its conceptual meaning in the same sentence.
+In the body, name the materials that matter to the work and connect what they do to the idea they carry. Do the same for a process or tool when how the work was made helps explain what it means.
 
 - ❌ *"cast resin and copper"*
 - ✅ *"translucent cast resin that traps suspended copper dust, holding decay mid-air"*
 
-Only name a material if you can say what it does for the idea. If you can't, cut it.
+The medium line is still a factual list. In the body, leave incidental materials in that list rather than forcing a conceptual reading onto each one.
 
 ### Vocabulary & Verb Matrix
 
@@ -225,17 +225,22 @@ Be ready to revise into:
 
 ## Red Flags — Fix If the Draft…
 
+Use these as revision prompts. How much material, process, or practice context belongs in the body depends on the work and the length of the text.
+
 - Opens with an abstract theme or with mechanism instead of the physical work
 - Breaks the Sentence 1 formula
 - Sounds like a curator wrote it
-- Is too vague or could describe any artwork
+- Stacks abstract concepts without showing where they appear in the work
+- Could describe almost any artist's work if the title were swapped
 - Explains too much
-- Uses too much jargon, or leans on generic verbs from the left column of the matrix
+- Uses jargon or complex phrasing where plain language would be just as precise
 - Lacks image, experience, or tension
 - Performs authenticity — sounds deep but says nothing specific
 - Reduces the medium to a tool credit
-- Lists a material or tool without its conceptual meaning
+- Lists a defining material without showing what it does for the idea, or skips a making choice that would clarify the work
 - Has no sense of scale, surface, light, or space
+- Repeats the artist's biography instead of explaining this piece; keep practice context only when it clarifies a choice or stake in the work
+- Tells viewers what to feel instead of describing what they encounter
 - Resolves ambiguity the work deliberately keeps open
 - Has a medium line that reads as prose, uses verbs or subjective adjectives, leads with a category word, or states an unverified fact
 - Writes a conventional field (medium, dimensions, credit, caption) in the artist's voice

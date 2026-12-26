@@ -5,8 +5,25 @@
     <link>https://leolau.hk/</link>
     <description>Art, writings, and projects by Leo Lau</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:08:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:02:39 +0000</lastBuildDate>
     <atom:link href="https://leolau.hk/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Deepfry Hermeneutics</title>
+      <link>https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</link>
+      <guid isPermaLink="true">https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</guid>
+      <description>An interactive autopsy of AI slop, tracking what survives of a city when a machine is forced to repeat itself to excess.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<h1>Deepfry Hermeneutics</h1>
+<p>Year: 2026 - ongoing<br>
+Type: website  </p>
+<hr>
+<p><img alt="Deepfry Hermeneutics interface, Hong Kong sequence with bounding boxes and tag analysis" src="https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/preview.webp"></p>
+<p><a href="https://deepfry-hermeneutics.leolau.hk/">https://deepfry-hermeneutics.leolau.hk/</a></p>
+<p>Deepfry Hermeneutics is an artistic research tool that initiates an algorithmic <em>dérive</em>. It runs an AI-generated image of a city through successive edits, each asked to look more like that city than the last.</p>
+<p>The first series features my hometown, Hong Kong, a city known for its hybridity and collective amnesia. At first, the lived city appears as a familiar juxtaposition of neon signs, double-decker trams, and packed streets. Soon, those details distort, and amplify into an absurd, non-human sublime.</p>
+<p>Each recursive editing prompt acts as a stratigraphic cut into latent space. Asking for <em>more</em> forces the model to excavate its most common signifiers and psychogeographic biases. Locked in semiotic stasis, the frame grows louder and more chaotic, succumbing to visual entropy while staying trapped in the same handful of tropes.</p>
+<p>It comprises three image sequences generated with GPT Image, Nano Banana Pro, and Krea. The interface invites you to put on an investigator’s hat: play through the sequence, zoom into the artefacts, and watch the tags and measurements drift.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Offload</title>
       <link>https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/</link>
@@ -17,14 +34,13 @@
 <p>Year: 2026<br>
 Type: Acrylic-painted PLA plastic and mechanical scale. Dimensions variable.  </p>
 <hr>
-<p>You are looking at a life-size human brain, coiled into a comical 💩 shape. It sits on the steel platter of a teal mechanical scale, ready to be sold by the kilo. Layered acrylic makes the 3D-printed plastic look fleshy and wet, as if the load was just dropped. It is repulsive and uncannily nonhuman. You should look away. Yet you lean in, and notice some gyri are so uniformly stacked they must be AI-generated, the unmistakable hallmark of algorithms that scrape, digest, and excrete slop across the internet.</p>
-<p>From a low angle, the platter’s reflection flattens the pink coil back into an ordinary brain silhouette, the mythical organ of pristine intelligence, the one we like to think is still doing the work. </p>
-<p>Mine isn&rsquo;t, entirely. This piece originated in an AI chat where I tried to learn about <a href="https://www.lesswrong.com/posts/JGhdRHpH6pDDnYjWT/an-intro-to-the-tensor-economics-blog">token economics</a>, <a href="https://www.upress.umn.edu/9781517902261/elements-of-a-philosophy-of-technology/">organ projection</a> and <a href="https://en.wikipedia.org/wiki/Abjection">abjection</a>, and to reflect on my career of building AI productivity tools. </p>
-<p>By using Nano Banana 2, Rodin Gen-2.5 and some corn-based filaments, I want to give physical form to the dread, skepticism, and lure of outsourcing our daily thinking to machines. Make a vulgar visual gag. And then ask: just wtf are we doing to our minds, and commoditizing with them?</p>
 <p><img alt="Offload, full view of the scale" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/preview.webp"></p>
 <p><img alt="Offload on a mechanical scale, reflected in the steel platter" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/reflection.webp"></p>
 <p><img alt="Offload, close-up of the painted surface" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/closeup.webp"></p>
-<p><img alt="Offload held in one hand" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/handheld.webp"></p>]]></content:encoded>
+<p>You are looking at a life-size human brain, coiled into a comical 💩 shape. It sits on the steel platter of a teal mechanical scale, ready to be sold by the kilo. Layered acrylic makes the 3D-printed plastic look fleshy and wet, as if the load was just dropped. It is repulsive and uncannily nonhuman. You should look away. Yet you lean in, and notice some gyri are so uniformly stacked they must be AI-generated, the unmistakable hallmark of algorithms that scrape, digest, and excrete slop across the internet.</p>
+<p>From a low angle, the platter’s reflection flattens the pink coil back into an ordinary brain silhouette, the mythical organ of pristine intelligence, the one we like to think is still doing the work. </p>
+<p>Mine isn&rsquo;t, entirely. This piece originated in an AI chat where I tried to learn about <a href="https://www.lesswrong.com/posts/JGhdRHpH6pDDnYjWT/an-intro-to-the-tensor-economics-blog">token economics</a>, <a href="https://www.upress.umn.edu/9781517902261/elements-of-a-philosophy-of-technology/">organ projection</a> and <a href="https://en.wikipedia.org/wiki/Abjection">abjection</a>, and to reflect on my career of building AI productivity tools. </p>
+<p>By using Nano Banana 2, Rodin Gen-2.5 and some corn-based filaments, I want to give physical form to the dread, skepticism, and lure of outsourcing our daily thinking to machines. Make a vulgar visual gag. And then ask: just wtf are we doing to our minds, and commoditizing with them?</p>]]></content:encoded>
     </item>
     <item>
       <title>Problems and Opportunity of Human Touch in AI Art</title>
@@ -200,6 +216,23 @@ Author: Leo Lau  </p>
 <p>Youtube videos of my community events using AI, memory recollection, and heat-transfer printing as artistic material:
 <a href="https://youtu.be/60zHfWOosC8?si=zvMY1PZPv2VElTTb">Mixed Initiative. &ldquo;<em>Thermal Cinema - Receipts for What Never Was</em>&rdquo;. 2025.</a>
 <a href="https://www.youtube.com/watch?v=JJiweyaLpC4">Mixed Initiative. &ldquo;<em>By You, for You, of You: An AI Storytelling Experiment</em>&rdquo;. 2025.</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Réel 香港:油麻地</title>
+      <link>https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/</link>
+      <guid isPermaLink="true">https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/</guid>
+      <description>A website that places 60 participant-filmed vertical reels beside 140 synthetic videos of Yau Ma Tei.</description>
+      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<h1>Réel 香港:油麻地</h1>
+<p>Year: 2025<br>
+Type: website  </p>
+<hr>
+<p><img alt="Réel 香港:油麻地, grid of participant and generated neighbourhood stills" src="https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/preview.webp"></p>
+<p><a href="https://reel-hk.leolau.hk/">https://reel-hk.leolau.hk/</a></p>
+<p><em>Réel HK: Yau Ma Tei</em> is a dataset exploration tool that sets participant-filmed vertical reels beside AI-generated visions of Yau Ma Tei, one of Hong Kong’s most culturally dense districts.</p>
+<p>Shot during a July 2025 walking tour I co-hosted, the human clips hold onto the neighbourhood’s unmarketable details: unscripted encounters with passersby and shopkeepers, and whatever felt ordinary, odd, or poetic.</p>
+<p>When given the same set of prompts, generative models reach straight for visual tropes—neon lights, old shophouses, street markets. Still, those clichés were never born inside the algorithm. Branding, social feeds, and the tourist gaze had already flattened the city that way in our cultural repertoire. Human and machine perception now mirror each other in a closed loop, letting marketable, reproducible shorthand masquerade as our shared language of placeness.</p>
+<p>Comparing footage pulled from a closed latent space with moments caught in the open street, this archive maps their tension. As you navigate and make sense of it, you begin to gain an intuition for how a machine turns cultural concepts into vectors, and how its hallucinations can be interpreted as meaningful mistakes.</p>]]></content:encoded>
     </item>
     <item>
       <title>The GenAI Startups Song</title>

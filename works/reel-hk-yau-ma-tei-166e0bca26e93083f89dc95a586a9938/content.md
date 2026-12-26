@@ -19,6 +19,4 @@ Shot during a July 2025 walking tour I co-hosted, the human clips hold onto the 
 
 When given the same set of prompts, generative models reach straight for visual tropes—neon lights, old shophouses, street markets. Still, those clichés were never born inside the algorithm. Branding, social feeds, and the tourist gaze had already flattened the city that way in our cultural repertoire. Human and machine perception now mirror each other in a closed loop, letting marketable, reproducible shorthand masquerade as our shared language of placeness.
 
-
-
 Comparing footage pulled from a closed latent space with moments caught in the open street, this archive maps their tension. As you navigate and make sense of it, you begin to gain an intuition for how a machine turns cultural concepts into vectors, and how its hallucinations can be interpreted as meaningful mistakes.

@@ -5,24 +5,24 @@
     <link>https://leolau.hk/</link>
     <description>Art, writings, and projects by Leo Lau</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:56:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:03:34 +0000</lastBuildDate>
     <atom:link href="https://leolau.hk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Deepfry Hermeneutics</title>
       <link>https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</link>
       <guid isPermaLink="true">https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</guid>
-      <description>An interactive autopsy of AI slop, tracking what survives of a city’s identity as a model is forced to exaggerate it frame after frame.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>An interactive autopsy of AI slop, tracking what survives of a city when a machine is forced to repeat itself to excess.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<h1>Deepfry Hermeneutics</h1>
 <p>Year: 2026 - ongoing<br>
 Type: website  </p>
 <hr>
 <p><img alt="Deepfry Hermeneutics interface, Hong Kong sequence with bounding boxes and tag analysis" src="https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/preview.webp"></p>
 <p><a href="https://deepfry-hermeneutics.leolau.hk/">https://deepfry-hermeneutics.leolau.hk/</a></p>
-<p>Deepfry Hermeneutics is an artistic research tool that runs an AI-generated image of a city through successive edits, each asked to look more like that city than the last.</p>
-<p>The first series features my hometown, Hong Kong, a city known for its hybridity and collective amnesia. At first, the city appears as a familiar juxtaposition of neon signs, double-decker trams, and packed streets. Soon, those details thicken, distort, and amplify into an absurd, non-human sublime.</p>
-<p>Asking for <em>more</em> forces the model to excavate its most common signifiers and stereotypical motifs. The frame grows louder and more chaotic while staying trapped in the same handful of tropes.</p>
-<p>Each city comprises three image sequences generated with GPT Image, Nano Banana Pro, and Krea. The interface invites you to put on an investigator’s hat: play through the sequence, zoom into the artefacts, and watch the tags and measurements drift.</p>]]></content:encoded>
+<p>Deepfry Hermeneutics is an artistic research tool that initiates an algorithmic <em>dérive</em>. It runs an AI-generated image of a city through successive edits, each asked to look more like that city than the last.</p>
+<p>The first series features my hometown, Hong Kong, a city known for its hybridity and collective amnesia. At first, the lived city appears as a familiar juxtaposition of neon signs, double-decker trams, and packed streets. Soon, those details distort, and amplify into an absurd, non-human sublime.</p>
+<p>Each recursive editing prompt acts as a stratigraphic cut into latent space. Asking for <em>more</em> forces the model to excavate its most common signifiers and psychogeographic biases. Locked in semiotic stasis, the frame grows louder and more chaotic, succumbing to visual entropy while staying trapped in the same handful of tropes.</p>
+<p>It comprises three image sequences generated with GPT Image, Nano Banana Pro, and Krea. The interface invites you to put on an investigator’s hat: play through the sequence, zoom into the artefacts, and watch the tags and measurements drift.</p>]]></content:encoded>
     </item>
     <item>
       <title>Offload</title>

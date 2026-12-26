@@ -5,8 +5,25 @@
     <link>https://leolau.hk/</link>
     <description>Art, writings, and projects by Leo Lau</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:36:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:37:35 +0000</lastBuildDate>
     <atom:link href="https://leolau.hk/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Deepfry Hermeneutics</title>
+      <link>https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</link>
+      <guid isPermaLink="true">https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/</guid>
+      <description>An interactive autopsy of AI slop, tracking what survives of a city when a machine is forced to repeat itself to excess.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<h1>Deepfry Hermeneutics</h1>
+<p>Year: 2026 - ongoing<br>
+Type: website  </p>
+<hr>
+<p><img alt="Deepfry Hermeneutics interface, Hong Kong sequence with bounding boxes and tag analysis" src="https://leolau.hk/works/deepfry-hermeneutics-bf6ac3ceb3f9221155d512ef5535badc/preview.webp"></p>
+<p><a href="https://deepfry-hermeneutics.leolau.hk/">https://deepfry-hermeneutics.leolau.hk/</a></p>
+<p>Deepfry Hermeneutics is an artistic research tool that initiates an algorithmic <em>dérive</em>. It runs an AI-generated image of a city through successive edits, each asked to look more like that city than the last.</p>
+<p>The first series features my hometown, Hong Kong, a city known for its hybridity and collective amnesia. At first, the lived city appears as a familiar juxtaposition of neon signs, double-decker trams, and packed streets. Soon, those details distort, and amplify into an absurd, non-human sublime.</p>
+<p>Each recursive editing prompt acts as a stratigraphic cut into latent space. Asking for <em>more</em> forces the model to excavate its most common signifiers and psychogeographic biases. Locked in semiotic stasis, the frame grows louder and more chaotic, succumbing to visual entropy while staying trapped in the same handful of tropes.</p>
+<p>It comprises three image sequences generated with GPT Image, Nano Banana Pro, and Krea. The interface invites you to put on an investigator’s hat: play through the sequence, zoom into the artefacts, and watch the tags and measurements drift.</p>]]></content:encoded>
+    </item>
     <item>
       <title>When AI sets the research agenda for evaluation</title>
       <link>https://leolau.hk/writings/when-ai-sets-the-research-agenda-for-evaluation-931809a2c9690332c65c0369871c8b04/</link>
@@ -116,14 +133,13 @@ Author: Leo Lau  </p>
 <p>Year: 2026<br>
 Type: Acrylic-painted PLA plastic and mechanical scale. Dimensions variable.  </p>
 <hr>
-<p>You are looking at a life-size human brain, coiled into a comical 💩 shape. It sits on the steel platter of a teal mechanical scale, ready to be sold by the kilo. Layered acrylic makes the 3D-printed plastic look fleshy and wet, as if the load was just dropped. It is repulsive and uncannily nonhuman. You should look away. Yet you lean in, and notice some gyri are so uniformly stacked they must be AI-generated, the unmistakable hallmark of algorithms that scrape, digest, and excrete slop across the internet.</p>
-<p>From a low angle, the platter’s reflection flattens the pink coil back into an ordinary brain silhouette, the mythical organ of pristine intelligence, the one we like to think is still doing the work. </p>
-<p>Mine isn&rsquo;t, entirely. This piece originated in an AI chat where I tried to learn about <a href="https://www.lesswrong.com/posts/JGhdRHpH6pDDnYjWT/an-intro-to-the-tensor-economics-blog">token economics</a>, <a href="https://www.upress.umn.edu/9781517902261/elements-of-a-philosophy-of-technology/">organ projection</a> and <a href="https://en.wikipedia.org/wiki/Abjection">abjection</a>, and to reflect on my career of building AI productivity tools. </p>
-<p>By using Nano Banana 2, Rodin Gen-2.5 and some corn-based filaments, I want to give physical form to the dread, skepticism, and lure of outsourcing our daily thinking to machines. Make a vulgar visual gag. And then ask: just wtf are we doing to our minds, and commoditizing with them?</p>
 <p><img alt="Offload, full view of the scale" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/preview.webp"></p>
 <p><img alt="Offload on a mechanical scale, reflected in the steel platter" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/reflection.webp"></p>
 <p><img alt="Offload, close-up of the painted surface" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/closeup.webp"></p>
-<p><img alt="Offload held in one hand" src="https://leolau.hk/works/offload-89bd5710188fefd650bcc555852d6aab/handheld.webp"></p>]]></content:encoded>
+<p>You are looking at a life-size human brain, coiled into a comical 💩 shape. It sits on the steel platter of a teal mechanical scale, ready to be sold by the kilo. Layered acrylic makes the 3D-printed plastic look fleshy and wet, as if the load was just dropped. It is repulsive and uncannily nonhuman. You should look away. Yet you lean in, and notice some gyri are so uniformly stacked they must be AI-generated, the unmistakable hallmark of algorithms that scrape, digest, and excrete slop across the internet.</p>
+<p>From a low angle, the platter’s reflection flattens the pink coil back into an ordinary brain silhouette, the mythical organ of pristine intelligence, the one we like to think is still doing the work. </p>
+<p>Mine isn&rsquo;t, entirely. This piece originated in an AI chat where I tried to learn about <a href="https://www.lesswrong.com/posts/JGhdRHpH6pDDnYjWT/an-intro-to-the-tensor-economics-blog">token economics</a>, <a href="https://www.upress.umn.edu/9781517902261/elements-of-a-philosophy-of-technology/">organ projection</a> and <a href="https://en.wikipedia.org/wiki/Abjection">abjection</a>, and to reflect on my career of building AI productivity tools. </p>
+<p>By using Nano Banana 2, Rodin Gen-2.5 and some corn-based filaments, I want to give physical form to the dread, skepticism, and lure of outsourcing our daily thinking to machines. Make a vulgar visual gag. And then ask: just wtf are we doing to our minds, and commoditizing with them?</p>]]></content:encoded>
     </item>
     <item>
       <title>Problems and Opportunity of Human Touch in AI Art</title>
@@ -301,15 +317,31 @@ Author: Leo Lau  </p>
 <a href="https://www.youtube.com/watch?v=JJiweyaLpC4">Mixed Initiative. &ldquo;<em>By You, for You, of You: An AI Storytelling Experiment</em>&rdquo;. 2025.</a></p>]]></content:encoded>
     </item>
     <item>
+      <title>Réel 香港:油麻地</title>
+      <link>https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/</link>
+      <guid isPermaLink="true">https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/</guid>
+      <description>A dataset exploration tool that sets participant-filmed vertical reels of Yau Ma Tei beside AI-generated visions of the same district.</description>
+      <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<h1>Réel 香港:油麻地</h1>
+<p>Year: 2025-2026<br>
+Type: website  </p>
+<hr>
+<p><img alt="Réel 香港:油麻地, grid of participant and generated neighbourhood stills" src="https://leolau.hk/works/reel-hk-yau-ma-tei-166e0bca26e93083f89dc95a586a9938/preview.webp"></p>
+<p><a href="https://reel-hk.leolau.hk/">https://reel-hk.leolau.hk/</a></p>
+<p><em>Réel HK: Yau Ma Tei</em> is a dataset exploration tool that sets participant-filmed vertical reels beside AI-generated visions of Yau Ma Tei, one of Hong Kong’s most culturally dense districts. Shot during a July 2025 walking tour I co-hosted with Kongcept, the human-shot reels hold onto the neighbourhood’s unmarketable details: unscripted encounters with passersby, shopkeepers, and whatever felt odd or poetic.</p>
+<p>When given the same prompts, generative models reach straight for visual tropes like neon lights, old shophouses, street markets. The machine isn’t to blame for these clichés. Advertising, social feeds, and the tourist gaze had already been flattening the city that way in our cultural repertoire. Human and machine perception now mirror each other in a loop, letting marketable, reproducible shorthand masquerade as our shared language of placeness. Comparing footage pulled from a closed latent space with moments caught in the open street, this archive maps their tension. As you navigate and make sense of it, you begin to gain an intuition for how a machine turns cultural concepts into vectors, and how its hallucinations could be interpreted as meaningful mistakes for further creations.</p>]]></content:encoded>
+    </item>
+    <item>
       <title>The GenAI Startups Song</title>
       <link>https://leolau.hk/works/the-genai-startups-song-66c0e40ab887ed4f19bea10ba62efccc/</link>
       <guid isPermaLink="true">https://leolau.hk/works/the-genai-startups-song-66c0e40ab887ed4f19bea10ba62efccc/</guid>
-      <description>The GenAI Startups Song rattles through Silicon Valley's favourite words over wobbly synthetic yodelling and western swing. With the looping visuals,…</description>
+      <description>https://www.youtube.com/watch?v=4IzeqEZUriE</description>
       <pubDate>Wed, 23 Oct 2024 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<h1>The GenAI Startups Song</h1>
 <p>Year: 2024<br>
 Type: audio, 3:24 min</p>
 <hr>
+<p><a href="https://www.youtube.com/watch?v=4IzeqEZUriE">https://www.youtube.com/watch?v=4IzeqEZUriE</a></p>
 <p>The GenAI Startups Song rattles through Silicon Valley&rsquo;s favourite words over wobbly synthetic yodelling and western swing. With the looping visuals, space cowboys ride past burning server farms toward fully automated luxury communism. Everyone looks confident.</p>
 <p>The lyrics are inspired by Draft Punk&rsquo;s &ldquo;Harder, Better, Faster, Stronger&rdquo; and &ldquo;Weird Al&rdquo; Yankovic&rsquo;s &ldquo;Mission Statement&rdquo;. The video was shared on LinkedIn with the artist&rsquo;s tech circles, and it got five likes at the time of writing. Impressive.</p>
 <p>Music generated by: SUNO AI</p>
@@ -320,7 +352,6 @@ Type: audio, 3:24 min</p>
 <blockquote>
 <p>prompt: {Painting of a team of silicon-valley startup founders, space cowboys, female AI companions, flying drones, stock charts, Ted Kaczynski unabomber in a dystopian AI gold rush. Background of burning forests fires and overheated server farms. Fully automated luxury communism.}</p>
 </blockquote>
-<p><a href="https://www.youtube.com/watch?v=4IzeqEZUriE">https://www.youtube.com/watch?v=4IzeqEZUriE</a></p>
 <h3>Lyrics</h3>
 <p>Mission. Vision.
 Action. Passion. </p>
@@ -365,21 +396,21 @@ Meeting adjourned.</p>]]></content:encoded>
       <title>You are a plastic bag waltzing in the wind, contemplating your recurrent escapes from this landfill</title>
       <link>https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/</link>
       <guid isPermaLink="true">https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/</guid>
-      <description>This work is a stop-motion video animated with a series of AI-generated images. It's accompanied by computationally generative music from Alex Bainter's…</description>
+      <description>https://www.youtube.com/watch?v=SaEFYVA5sR4</description>
       <pubDate>Mon, 01 Aug 2022 00:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<h1>You are a plastic bag waltzing in the wind, contemplating your recurrent escapes from this landfill</h1>
 <p>Year: 2022<br>
 Type: video, 39:43 min</p>
 <hr>
+<p><img alt="bag-1" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-1.webp"></p>
+<p><img alt="bag-2" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-2.webp"></p>
+<p><img alt="bag-3" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-3.webp"></p>
+<p><a href="https://www.youtube.com/watch?v=SaEFYVA5sR4">https://www.youtube.com/watch?v=SaEFYVA5sR4</a></p>
 <p>This work is a stop-motion video animated with a series of AI-generated images. It&rsquo;s accompanied by computationally generative music from Alex Bainter&rsquo;s generative.fm project.</p>
 <p>Multiple generations of plastic bags appear to float mid-air, journeying through landfills and painterly clouds before returning to where they started. They waltz as if choosing their own path, but the wind was always deciding. </p>
 <p>The title borrows from the YouTube mixtapes that kept people company during COVID lockdown: long, ambient, titled like a gentle slice of life when you&rsquo;re getting through the day.</p>
 <p>The video was made the year when Hong Kong was experiencing one of its greatest political unravellings, the month when the world was navigating the technical marvels of GenAI, and the day before the artist turned 30. It reflects on the sense of agency, powerlessness, and belonging, as seen through the eyes of a Hong Konger witnessing how history unwinds itself.</p>
-<p>The bag still stays in the air.</p>
-<p><img alt="bag-1" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-1.webp"></p>
-<p><img alt="bag-2" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-2.webp"></p>
-<p><img alt="bag-3" src="https://leolau.hk/works/you-are-a-plastic-bag-waltzing-in-the-wind-22f13aa0739af7a22b9eec19d86ff8af/bag-3.webp"></p>
-<p><a href="https://www.youtube.com/watch?v=SaEFYVA5sR4">https://www.youtube.com/watch?v=SaEFYVA5sR4</a></p>]]></content:encoded>
+<p>The bag still stays in the air.</p>]]></content:encoded>
     </item>
     <item>
       <title>We are not the artists. We are the medium.</title>
@@ -423,16 +454,16 @@ Author: Leo Lau  </p>
 <p>Year: 2014<br>
 Type: mixed-media installation with found objects, and LED light panel. Dimensions variable.</p>
 <hr>
+<p><img alt="How I cook objects 1" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/preview.webp"></p>
+<p><img alt="How I cook shadow" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/shadow.webp"></p>
+<p><img alt="How I cook objects 2" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/objects-2.webp"></p>
 <p>This is a shadow sculpture made from the everyday language of a Hong Kong family kitchen: plates, cans, sauces, condiments, and utensils gathered from my home or bought because they resembled the things my mother would use.</p>
 <p>At first glance, it appears as a chaotic pile of cooking objects. Under light, it casts the silhouette of my mother.</p>
 <p>I made this work in my bachelor&rsquo;s graduation year, when cooking had become a personal ritual of independence. At the time, I wanted to prove that I could take care of myself, grow beyond family dependency, and form a life that was my own.</p>
 <p>The project began inside an advertising-design brief, but somewhere in the process it escaped the brief and became something more explorative and expressive. Looking back now, doing this piece was an early attempt to inspect and embrace my inheritance.</p>
 <p>The objects carried both affection and resistance. My mother&rsquo;s presence is cast through the materials that shaped how I understand care, habit, authority, and identity.</p>
 <p>After the graduation show ended, I dismantled the sculpture and used some of its ingredients to cook dinner for my mother: an ordinary home meal, with fried vegetables and steamed fish.</p>
-<p>She responded with a slight nod of appreciation.</p>
-<p><img alt="How I cook objects 1" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/preview.webp"></p>
-<p><img alt="How I cook shadow" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/shadow.webp"></p>
-<p><img alt="How I cook objects 2" src="https://leolau.hk/works/how-i-cook-97090f79c5ac45862bea1ca3f569d9bc/objects-2.webp"></p>]]></content:encoded>
+<p>She responded with a slight nod of appreciation.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>

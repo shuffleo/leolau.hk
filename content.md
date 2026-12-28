@@ -14,4 +14,6 @@
 
 Find me on [Insta](https://www.instagram.com/shuffleo/) / [LinkedIn](https://www.linkedin.com/in/shuffleo/) / [GitHub](https://github.com/shuffleo) / [Mail](mailto:shuffleo@gmail.com)
 
+[CV (PDF)↗](./leo-lau-cv.pdf)
+
 © 2026

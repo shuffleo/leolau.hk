@@ -2,6 +2,12 @@
 
 ### 2026
 
+#### [When AI sets the research agenda for evaluation](./when-ai-sets-the-research-agenda-for-evaluation-931809a2c9690332c65c0369871c8b04/)
+Five human-centred ideas for keeping AI evaluation grounded in people, rather than in what is easy to measure.
+
+#### [The boundary between self and stuff](./the-boundary-between-self-and-stuff-4a61ee9860db0f6ab48478f24bcd8d48/)
+A skeptical look at wetware computing, from neurons on a chip to living tissue as techno-capitalist infrastructure.
+
 #### [Problems and Opportunity of Human Touch in AI Art](./problems-and-opportunity-of-human-touch-in-ai-art-23a33cee4ef68360002482c557cad13f/)
 A deep look at what human touch means in AI art across effort, intent, authenticity, and lived experience.
 

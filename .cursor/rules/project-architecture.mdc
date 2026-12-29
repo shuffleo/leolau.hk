@@ -33,7 +33,7 @@ alwaysApply: true
 The address bar path can become **longer than the real folder name** (full title slug + id), while GitHub Pages only serves files under the **original** directory. After `replaceState`, the document URL no longer matches that directory.
 
 - **Markdown images** use relative `src` (e.g. `![alt](./photo.webp)`). The browser resolves them against the **current** URL, so they would 404 under the cosmetic path unless fixed.
-- **Mitigation:** `app.js` snapshots the deployed entry path at load (`__LEO_ENTRY_ASSET_BASE`) and rewrites relative `<img src>` in `improveImageHandling()` before requests fire. Do **not** remove this without an equivalent fix (e.g. absolute asset URLs generated at build time).
+- **Mitigation:** `app.js` snapshots the deployed entry path at load (`__LEO_ENTRY_ASSET_BASE`) and rewrites relative `<img src>`, `<video src>`, and `<source src>` in `improveImageHandling()` before requests fire. Do **not** remove this without an equivalent fix (e.g. absolute asset URLs generated at build time).
 - **`fetch('content.md')`** runs before `replaceState`, so body text still loads; the pitfall is mainly **relative assets** after the URL changes.
 - **Verify** entry pages on the real Pages base path (`leolau.hk/.../`) when changing URL or image pipeline code, especially works with long `#` titles vs. short folder slugs.
 
